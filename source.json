@@ -4,6 +4,7 @@
     {
       "name": "YouTubePlus",
       "bundleIdentifier": "com.google.ios.youtube",
+      "marketplaceID": "544007664",
       "developerName": "YouTubePlus",
       "localizedDescription": "Unofficial YouTube 21.13.6 build with YouTubePlus 5.2b4. Direct IPA download. Installation through AltStore PAL is unavailable.",
       "category": "entertainment",

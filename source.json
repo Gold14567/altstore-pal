@@ -1,5 +1,55 @@
 {
   "name": "Gold14567 Apps",
-  "apps": [],
+  "apps": [
+    {
+      "name": "YouTubePlus",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "YouTubePlus",
+      "localizedDescription": "Unofficial YouTube 21.13.6 build with YouTubePlus 5.2b4 for AltStore Classic.",
+      "category": "entertainment",
+      "iconURL": "https://raw.githubusercontent.com/Gold14567/altstore-pal/main/youtubeplus.png",
+      "versions": [
+        {
+          "version": "21.13.6",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/Gold14567/altstore-pal/releases/download/ytplus-5.2b4/21.13.6_YouTubePlus_5.2b4.ipa",
+          "size": 126776343,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.device-information.user-assigned-device-name",
+          "com.apple.developer.group-session",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.siri",
+          "com.apple.developer.storekit.request-data",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created."
+        }
+      }
+    }
+  ],
   "news": []
 }
